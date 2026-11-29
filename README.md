@@ -27,6 +27,11 @@ Me interesan el desarrollo backend, la ingeniería de datos y la ciberseguridad.
 |:---|:---|:---|
 | **Hackathon Aligo, Defensores Informáticos** (Talento Tech)<br><sub>Repo privado</sub> | Framework de comando y control para laboratorio autorizado, con protocolo binario propio y cifrado autenticado | `Python` `X25519` `ChaCha20-Poly1305` |
 | **[repeat-me](https://github.com/Danieldlr13/repeat-me)** | Convierte un dispositivo Linux en un punto de acceso WiFi con un solo comando | `Shell` `hostapd` `dnsmasq` |
+
+## `04` Optimización
+
+| Proyecto | Qué hace | Stack |
+|:---|:---|:---|
 | **[openclaw-raspberry-pi-optimization](https://github.com/Danieldlr13/openclaw-raspberry-pi-optimization)** | Reduce el arranque del asistente OpenClaw en una Raspberry Pi 4 de 8,6 min a 77 s, con instalador, vuelta atrás y pruebas en CI | `Shell` `systemd` `GitHub Actions` |
 
 ## Tecnologías
